@@ -1,4 +1,12 @@
-All files in this directory (Pharmacolibrary) and in all subdirectories are licensed under the BSD 3-Clause License.
+All files in this directory (Pharmacolibrary) and in all subdirectories are licensed under the BSD 3-Clause License,
+except the third-party material listed in NOTICE.md, which keeps its own terms. In short:
+  - the drug summaries in the Documentation annotations of Pharmacolibrary/Drugs/ are adapted
+    from Wikipedia and are shared under CC BY-SA 4.0;
+  - the ATC codes and class names, and the ATC-based package structure of Pharmacolibrary/Drugs/,
+    belong to the WHO Collaborating Centre for Drug Statistics Methodology, Oslo, and are used
+    under its terms (non-commercial use; commercial use needs the Centre's permission);
+  - identifiers and values taken from Wikidata, ChEBI, PubChem, CPIC and ClinPGx keep their
+    sources' terms.
 
 Copyright (c) 2025–2026
 VITO NV (Flemish Institute for Technological Research);

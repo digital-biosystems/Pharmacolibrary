@@ -26,8 +26,11 @@ version under CC BY-SA 4.0 or a compatible licence.
   National Library of Medicine data, https://pubchem.ncbi.nlm.nih.gov/docs/downloads. The values
   may come from data providers who set their own terms.
 * DrugBank accession numbers (`drugbankId`) and the links to go.drugbank.com: identifiers only.
-  The library contains no DrugBank descriptions, pharmacology text or other DrugBank content. Use of
-  DrugBank itself is subject to its own licence (https://go.drugbank.com/releases/latest).
+  The library contains no DrugBank descriptions or pharmacology text. However, the language model
+  that wrote a drug summary was also given the drug's routes of administration and dosage forms
+  from DrugBank, and the summary may state them. Such files say so in their attribution line
+  ("DrugBank's routes and dosage forms"). The summaries will be regenerated without DrugBank input.
+  Use of DrugBank itself is subject to its own licence (https://go.drugbank.com/releases/latest).
 
 ## ATC classification (WHO)
 
