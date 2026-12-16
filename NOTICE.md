@@ -55,6 +55,14 @@ The reference models (`*_reference.mo`) take parameter values from the papers na
 Parameter values are facts reported by the authors. The library does not copy the text, tables or
 figures of those papers, and each model names its source. Cite the paper when you use the model.
 
+## Paper and images
+
+The paper `doc/Pharmacolibrary_Modelica_Paper.pdf` (Proceedings of the 16th International
+Modelica & FMI Conference, https://doi.org/10.3384/ecp21861) is © its authors and licensed under
+CC BY 4.0, not under the BSD licence; see `doc/LICENSE.md`. The poster in `doc/` and the images
+in `Pharmacolibrary/Resources/Icons/` are the work of the Pharmacolibrary authors and are
+licensed under the BSD 3-Clause License with the rest of the library.
+
 ## Software
 
 The generated models and the build process need OpenModelica (OSMC Public License, GPL-compatible)

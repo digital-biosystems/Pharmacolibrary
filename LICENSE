@@ -7,6 +7,8 @@ except the third-party material listed in NOTICE.md, which keeps its own terms. 
     under its terms (non-commercial use; commercial use needs the Centre's permission);
   - identifiers and values taken from Wikidata, ChEBI, PubChem, CPIC and ClinPGx keep their
     sources' terms.
+  - the paper doc/Pharmacolibrary_Modelica_Paper.pdf is licensed under CC BY 4.0
+    (see doc/LICENSE.md).
 
 Copyright (c) 2025–2026
 VITO NV (Flemish Institute for Technological Research);
